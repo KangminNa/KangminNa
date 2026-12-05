@@ -6,6 +6,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2C5364&center=true&vCenter=true&width=560&lines=%EC%84%9C%EB%B2%84%EC%99%80+%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4;Building+the+tools+I+actually+use;Self-hosting+%C2%B7+Infra+%C2%B7+AI+Agents" alt="Typing SVG" />
 </a>
 
+<p>
+  <a href="https://www.linkedin.com/in/kangmin-na-2470602b3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/KangminNa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
 </div>
 
 ## 👋 About
