@@ -7,8 +7,11 @@
 </a>
 
 <p>
-  <a href="https://www.linkedin.com/in/kangmin-na-2470602b3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kangminna"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/KangminNa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <br/>
+  <a href="mailto:nkm@moida.ai.kr"><img src="https://img.shields.io/badge/Email-nkm%40moida.ai.kr-2C5364?style=for-the-badge&logo=minutemailer&logoColor=white" /></a>
+  <a href="mailto:nakangmin4023@gmail.com"><img src="https://img.shields.io/badge/Gmail-nakangmin4023%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 </div>
