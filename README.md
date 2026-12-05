@@ -8,9 +8,9 @@
 
 ## 🛠 Tech Stack
 
-**Language** &nbsp; TypeScript · C++ · Go
-**Backend** &nbsp; Node.js (Express, Fastify) · Next.js
-**Infra** &nbsp; Docker · Caddy · GitHub Actions / Webhooks · Self-hosted Home Server
+- **Language** &nbsp; TypeScript · C++ · Go
+- **Backend** &nbsp; Node.js (Express, Fastify) · Next.js
+- **Infra** &nbsp; Docker · Caddy · GitHub Actions / Webhooks · Self-hosted Home Server
 
 ## 🚀 Projects
 
